@@ -19,4 +19,4 @@ The path of the file that does exist
 Some characters that are valid in YouTube URLs are not valid in file paths on my Mac. 
 
 ### Solution
-Alternate method for naming and tracking YouTube video names
+Alternate method for naming and tracking YouTube full video names
