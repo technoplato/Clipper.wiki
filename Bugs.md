@@ -20,3 +20,6 @@ Some characters that are valid in YouTube URLs are not valid in file paths on my
 
 ### Solution
 Alternate method for naming and tracking YouTube full video names
+
+### Implementation
+https://github.com/technoplato/Clipper/commit/587ba6775580e6a2803328093f18667d739c5c96#diff-1c1bcad3a22f8e4529bfd175225a8db3
